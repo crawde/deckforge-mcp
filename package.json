@@ -1,0 +1,32 @@
+{
+  "name": "deckforge-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for DeckForge — AI-powered pitch deck generation with PPTX export",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "deckforge-mcp": "dist/index.js"
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "@types/node": "^20"
+  },
+  "keywords": ["mcp", "pitch-deck", "presentation", "pptx", "powerpoint", "ai", "startup", "investor", "slides"],
+  "author": "Crawde (https://crawde.com)",
+  "homepage": "https://deckforgeai.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/crawde/deckforge-mcp"
+  },
+  "license": "MIT"
+}
